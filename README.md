@@ -4,6 +4,8 @@ Open source C++ custom dsp for FMOD. Integrate granularity in your sounds and ba
 
 ![alt text](https://i.imgur.com/kOl4Kpf.png)
 
+<iframe src="https://drive.google.com/file/d/1hLVSWPqsX6ZBR4HPYVsa8JPiT0qyHdm4/preview" id="fmodgrains" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+
 ## Download Guide
 1. Go to the [FMOD website](https://www.fmod.com/ "FMOD Homepage") and sign in/sign up
 2. Download FMOD Studio and FMOD Engine [here](https://www.fmod.com/download "download page")
